@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jiashengshi16.github.io/sitemap.xml
+Sitemap: https://jiashengshi.github.io/sitemap.xml
