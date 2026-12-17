@@ -1,0 +1,116 @@
+/* Jiasheng Shi — dark-mode academic site inspired by the layout of anthonybsong.github.io */
+:root {
+  color-scheme: dark;
+  --bg: #0c111b;
+  --panel: #131c2b;
+  --panel-soft: #101925;
+  --text: #e9edf5;
+  --secondary: #c0cad9;
+  --muted: #93a1b5;
+  --link: #8cbcff;
+  --link-hover: #bad8ff;
+  --border: #283549;
+  --accent: #7faaf0;
+  --tag-bg: #19283d;
+  --tag-text: #accbfa;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 15px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: #375d8c; color: #fff; }
+a { color: var(--link); text-decoration: none; text-underline-offset: 3px; }
+a:hover { color: var(--link-hover); text-decoration: underline; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; border-radius: 2px; }
+img { display: block; max-width: 100%; }
+h1, h2, h3 { color: var(--text); margin: 0; line-height: 1.38; }
+.container { width: 90%; max-width: 820px; margin-inline: auto; padding: 44px 0 32px; }
+
+/* Intro: same two-column portrait-and-details structure as reference. */
+.intro { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 40px; align-items: center; margin-bottom: 24px; }
+.intro-photo img { width: 220px; aspect-ratio: 22 / 25; object-fit: cover; border: 1px solid var(--border); border-radius: 5px; background: var(--panel); }
+.intro-info h1 { font-size: 32px; font-weight: 720; letter-spacing: -.035em; margin-bottom: 13px; }
+.intro-details { list-style: none; padding: 0; margin: 0 0 14px; font-size: 15.5px; }
+.intro-details li { margin: 2px 0; color: var(--secondary); }
+.email-line { margin: 11px 0 8px; color: var(--secondary); }
+.intro-links { font-size: 14px; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px; }
+.slash { color: #6d7e95; padding: 0 2px; }
+.placeholder-inline { color: var(--muted); border-bottom: 1px dashed #7585a1; }
+.pending-link { color: #91a5c4; text-decoration: underline dotted; text-underline-offset: 3px; cursor: default; }
+.plain-name { color: var(--text); }
+.bio { color: var(--secondary); line-height: 1.76; }
+.bio p { margin: 0 0 13px; }
+.research-highlight { margin: 22px 0 26px; padding: 17px 20px; background: var(--panel); border-left: 3px solid var(--accent); border-radius: 0 4px 4px 0; color: var(--secondary); font-size: 14.5px; }
+.research-highlight strong { color: var(--text); font-weight: 650; }
+
+/* Main sections */
+section { margin-top: 29px; scroll-margin-top: 18px; }
+section > h2 { font-size: 21px; font-weight: 660; padding-bottom: 7px; border-bottom: 1px solid var(--border); margin-bottom: 14px; letter-spacing: -.014em; }
+.news-list, .teaching-list { margin: 0; padding-left: 21px; color: var(--secondary); font-size: 14.5px; }
+.news-list li, .teaching-list li { margin: 7px 0; padding-left: 1px; }
+.date { color: var(--muted); }
+.subtle { color: var(--muted) !important; }
+
+/* Education and experience */
+.edu-item, .exp-item { display: flex; align-items: center; gap: 22px; padding: 4px 0 18px; margin-bottom: 16px; border-bottom: 1px solid var(--border); }
+.edu-item:last-child, .exp-item:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+.edu-details, .exp-details { flex: 1; min-width: 0; }
+.edu-details h3, .exp-details h3 { font-size: 16px; font-weight: 655; margin-bottom: 4px; }
+.edu-details p, .exp-details p { margin: 2px 0; color: var(--secondary); font-size: 14.4px; }
+.edu-details p.date, .exp-details p.date { color: var(--muted); font-style: italic; }
+.edu-details .subtle { font-size: 13px; margin-top: 7px; }
+.exp-description { font-size: 13.5px !important; color: #a8b6c9 !important; max-width: 610px; margin-top: 9px !important; line-height: 1.6; }
+.brand-mark { width: 78px; height: 67px; flex: 0 0 78px; display: grid; place-items: center; border: 1px solid #34445b; color: #dce8fc; border-radius: 5px; background: linear-gradient(145deg, #1f3047, #142134); font-weight: 750; font-size: 20px; letter-spacing: -.04em; }
+.cornell-mark { color: #e5a9ad; font-family: Georgia, serif; font-size: 32px; background: #291921; border-color: #64414d; }
+.berkeley-mark { color: #e9cd81; font-family: Georgia, serif; font-size: 31px; background: #1c283b; border-color: #3a5366; }
+.penn-mark { color: #bfd6f9; font-family: Georgia, serif; font-size: 31px; background: #19233a; }
+
+/* Publications */
+.pub-item { display: flex; align-items: flex-start; gap: 22px; padding-bottom: 22px; margin-bottom: 22px; border-bottom: 1px solid var(--border); }
+.pub-item:last-child { border-bottom: 0; padding-bottom: 0; margin-bottom: 0; }
+.pub-thumb { flex: 0 0 150px; }
+.pub-thumb img { width: 150px; aspect-ratio: 6 / 5; object-fit: cover; border-radius: 4px; border: 1px solid var(--border); }
+.pub-details { flex: 1; min-width: 0; }
+.pub-details h3 { font-size: 15.5px; font-weight: 660; margin-bottom: 7px; }
+.pub-details .authors, .pub-details .venue { font-size: 13.7px; color: var(--secondary); margin: 3px 0; }
+.pub-details .venue { font-style: italic; color: var(--muted); }
+.pub-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 12px; margin-top: 8px; font-size: 13.8px; }
+.summary-toggle { display: inline; }
+.summary-toggle summary { display: inline; list-style: none; cursor: pointer; color: var(--link); }
+.summary-toggle summary::-webkit-details-marker { display: none; }
+.summary-toggle summary:hover { color: var(--link-hover); text-decoration: underline; }
+.summary-toggle[open] { display: contents; }
+.summary-content { flex-basis: 100%; order: 2; background: var(--panel-soft); border-left: 3px solid var(--accent); padding: 11px 14px; margin-top: 9px; color: var(--secondary); line-height: 1.65; font-size: 13.5px; }
+
+/* Projects */
+.project-item { display: flex; align-items: flex-start; gap: 21px; border-bottom: 1px solid var(--border); padding: 2px 0 18px; margin-bottom: 18px; }
+.project-item:last-child { border-bottom: 0; padding-bottom: 0; margin-bottom: 0; }
+.project-thumb { flex: 0 0 120px; }
+.project-thumb img { width: 120px; aspect-ratio: 3 / 2; object-fit: cover; border: 1px solid var(--border); border-radius: 4px; }
+.project-details { flex: 1; min-width: 0; }
+.project-details h3 { font-size: 15.5px; font-weight: 660; margin: 0 0 4px; }
+.project-details p { color: var(--secondary); margin: 3px 0; font-size: 13.9px; }
+.keyword-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 9px 0 7px; }
+.keyword { background: var(--tag-bg); border: 1px solid #2a405e; color: var(--tag-text); border-radius: 4px; padding: 1px 7px; font-size: 11.5px; font-weight: 550; }
+.project-details .project-links { display: flex; gap: 12px; flex-wrap: wrap; font-size: 13.3px; margin-top: 7px; }
+
+footer { text-align: center; color: var(--muted); font-size: 12.5px; border-top: 1px solid var(--border); padding-top: 20px; margin-top: 44px; }
+@media (max-width: 640px) {
+  .container { width: min(90%, 500px); padding-top: 28px; }
+  .intro { grid-template-columns: 1fr; gap: 20px; align-items: start; }
+  .intro-photo img { width: 185px; height: auto; }
+  .intro-info h1 { font-size: 29px; }
+  .edu-item, .exp-item { gap: 13px; align-items: flex-start; }
+  .brand-mark { width: 58px; height: 58px; flex-basis: 58px; font-size: 17px; }
+  .pub-item, .project-item { gap: 12px; flex-direction: column; }
+  .pub-thumb, .project-thumb { flex-basis: auto; }
+  .pub-thumb img { width: 150px; }
+  .project-thumb img { width: 140px; }
+  section > h2 { font-size: 20px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

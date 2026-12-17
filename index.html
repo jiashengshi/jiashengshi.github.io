@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Jiasheng Shi — Computer Science undergraduate and researcher at Cornell University. Working on computer vision, vision-language models, and scientific AI agents.">
+  <title>Jiasheng Shi</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <!-- INTRO: Replace assets/profile-placeholder.svg with a photo of yourself. -->
+    <header class="intro" id="top">
+      <div class="intro-photo">
+        <img src="assets/profile3.png"
+            alt="Jiasheng Shi"
+            width="220"
+            height="250">
+      </div>
+      <div class="intro-info">
+        <h1>Jiasheng Shi</h1>
+        <ul class="intro-details">
+          Cornell CS
+        </ul>
+        <!-- TODO: Enter your actual public email address. -->
+        <p class="email-line">
+  ✉ Email: <a href="mailto:js3672@cornell.edu">js3672@cornell.edu</a>
+</p>
+        </nav>
+      </div>
+    </header>
+
+    <!-- BIO: Based on Jiasheng_Resume.pdf; adjust tone as desired. -->
+    <div class="bio">
+      <p>I'm an undergrad student at Cornell University, getting a B.S. in Computer Science. My research is in computer vision and AI agents for scientific discovery. Outside of research, I play classical and flamenco guitar and serve as president of the Cornell Klezmer Ensemble.</p>
+      <p>At Cornell, I work with Prof. Bharath Hariharan on visual recognition in cluttered scenes and Prof. <span class="plain-name">Jennifer Sun</span> on experience transfer for scientific AI agents. Previously, I worked with Prof. <span class="plain-name">Alyosha Efros</span> at the Berkeley Artificial Intelligence Research Lab and Prof. <span class="plain-name">Don Greenberg</span> at Cornell's computer graphics research lab.</p>
+    </div>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="edu-item">
+        <div class="edu-details">
+          <h3>Cornell University</h3>
+          <p>B.S. in Computer Science, College of Engineering</p>
+          <p class="date">Aug 2023 – May 2027
+          <p class="subtle">Relevant coursework: Computer Vision, Deep Learning, Frontiers of Computer Vision, Analysis of Algorithms, Structure and Information of Networks, Linear Algebra, Multivariable Calculus, Differential Equations, Manifolds and Ordinary Forms, Differential Geometry.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <h2>Research/Work Experience</h2>
+      <div class="exp-item">
+        <div class="exp-details">
+          <h3>Cornell University — Vision Research </h3>
+          <p>Undergraduate Researcher · Visual recognition in cluttered scenes</p>
+          <p>Advisor: Prof. Bharath Hariharan</p>
+          <p class="date">Jun 2025 – Present</p>
+          <p class="exp-description">Built a 422 image–question benchmark to study contextual hallucinations in vision-language models, vision-language-action models, and object detectors. Used feature visualization and spectral clustering to investigate context-sensitive representations.</p>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-details">
+          <h3>Cornell University — Scientific Agents Research</h3>
+          <p>Undergraduate Researcher · Experience transfer across materials tasks</p>
+          <p>Advisor: Prof. Jennifer Sun</p>
+          <p class="date">Jun 2026 – Present</p>
+          <p class="exp-description">Developed task-transfer graphs and a graph-traversal scheduler for scientific LLM agents. Improved DeepSeek and Gemini by 31–37% over baseline in reported experiments.</p>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-details">
+          <h3>Berkeley Artificial Intelligence Research Lab</h3>
+          <p>Researcher · Cross-modal learning for food images and smell compounds</p>
+          <p>Advisor: Prof. Alyosha Efros, Yutong Bai</p>
+          <p class="date">Jun 2024 – Aug 2024</p>
+          <p class="exp-description">Fine-tuned CLIP ViT-B/16 models on a combined dataset of over 5.2 million food image–text pairs, spanning 496 food types and 330 smell compounds.</p>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-details">
+          <h3>Program of Computer Graphics — Cornell University</h3>
+          <p>Researcher · Physics-based VR hand grasping</p>
+          <p>Advisor: Prof. Don Greenberg</p>
+          <p class="date">Jan 2024 – May 2024</p>
+          <p class="exp-description">Developed an Unreal Engine grasping system for Oculus Pro / Quest 3 using hand tracking and simulated finger-joint forces, without handheld controllers or haptic gloves.</p>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-details">
+          <h3>EGO4D — University of Pennsylvania</h3>
+          <p>Data Collector</p>
+          <p class="date">Mar 2023 – Aug 2023</p>
+          <p class="exp-description">Collected 80+ hours of first-person activity footage, built an Android recording walkthrough, and labeled music performance techniques in 21 hours of video.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications">
+      <h2>Publications &amp; Submissions</h2>
+      <article class="pub-item">
+        <div class="pub-thumb">
+          <img src="assets/13.png" alt="Placeholder image for the Lost in the Sauce of Clutter research" width="150" height="125">
+        </div>
+        <div class="pub-details">
+          <h3>Lost in the Sauce of Clutter: A VLM Benchmark for Recognition in Cluttered Scenes</h3>
+          <p class="authors"><strong>Jiasheng Shi</strong>, Chia-Hsiang Kao, Bharath Hariharan</p>
+          <p class="venue">Submitted to ECCV 2026 and CVPR 2026 workshop</p>
+          <div class="pub-links">
+            <details class="summary-toggle">
+              <summary>[summary]</summary>
+              <div class="summary-content">A handmade benchmark of 422 image–question pairs designed to expose contextual hallucinations and missed objects in cluttered scenes. The research also studies changes in encoder representations using feature visualization and similarity-graph spectral clustering.</div>
+            </details>
+          </div>
+        </div>
+      </article>
+      <article class="pub-item">
+        <div class="pub-thumb">
+          <img src="assets/graph.png" alt="Placeholder image for the Multi-Task Wannierisation research" width="150" height="125">
+        </div>
+        <div class="pub-details">
+          <h3>Experience Transfer for Scientific Agents</h3>
+          <p class="authors">Paramjyoti Mohapatra*, <strong>Jiasheng Shi*</strong>, Anil Damle, Jennifer Sun <span class="subtle">(* equal contribution)</span></p>
+          <p class="venue">Submitted to Terminal-Bench-Science, 2026</p>
+          <div class="pub-links">
+            <details class="summary-toggle">
+              <summary>[summary]</summary>
+              <div class="summary-content">A framework for transferring useful scientific-agent experience across materials. It combines expert-informed electronic-structure features, LLM-refined transfer graphs, and task scheduling to improve the quality of scientific workflows.</div>
+            </details>
+          </div>
+        </div>
+      </article>
+    </section>
+
+
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <ul class="teaching-list">
+        <li><strong>CS 4782/5782: Deep Learning</strong> — Head Teaching Assistant, Spring 2026 (returning Spring 2027). Dedicated over 220 hours to adapt the course for 400 students; created coursework and exams, led review sessions, and answered 500+ Ed discussion questions.</li>
+        <li><strong>CS 1620: Visual Imaging in the Electronic Age</strong> — Teaching Assistant, Fall 2024. Led weekly discussions covering transformations, ray tracing, reflection models, radiosity, and color science.</li>
+      </ul>
+    </section>
+
+
+    <section id="projects">
+      <h2>Independent Projects</h2>
+
+      <article class="project-item">
+        <div class="project-details">
+          <h3>Self-Designed Ergo Road Rowing Machine</h3>
+
+          <p>
+            Designed and built a bike-rowing machine hybrid with
+            a custom steering system for road rowing. Created
+            3D models and movement animations in SolidWorks,
+            and developed mathematical and physics models to
+            calculate steering forces and dimensions.
+          </p>
+          </div>
+
+          <p class="project-links">
+            <a href="https://photos.app.goo.gl/8SS3CTySLSGXE8LL7"
+              target="_blank" rel="noopener noreferrer">
+              [video 1]
+            </a>
+
+            <a href="https://photos.app.goo.gl/sKGs3c75HsUEyrpA8"
+              target="_blank" rel="noopener noreferrer">
+              [video 2]
+            </a>
+          </p>
+        </div>
+      </article>
+
+    </section>
+
+
+    <section id="outside">
+      <h2>Outside of Research</h2>
+      <ul class="teaching-list">
+        <li><strong>Cornell Klezmer Ensemble</strong> — President since January 2024, organizing rehearsals and performing in the Finger Lakes region.</li>
+        <li>
+          <strong>Classical &amp; Flamenco Guitar</strong>
+          — Playing since 2013; first prize at the
+          2022 PCGS National Competition.
+          <a href="https://youtu.be/z5fxJpINXkQ"
+            target="_blank" rel="noopener noreferrer">
+            [performance video]
+          </a>
+        </li>
+
+      </ul>
+    </section>
+
+    <footer>© 2026 Jiasheng Shi <span aria-hidden="true">·</span> Last updated October 2026 <span aria-hidden="true">·</span> <a href="#top">Back to top ↑</a></footer>
+  </main>
+</body>
+</html>
