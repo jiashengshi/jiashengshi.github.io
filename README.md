@@ -1,3 +1,3 @@
-# jiashengshi16.github.io
+# jiashengshi.github.io
 
 personal website
