@@ -114,41 +114,6 @@
           </a>
           <figcaption><strong>Figure 1 · Benchmark teaser.</strong> Leading VLMs and object detectors hallucinate expected-but-absent objects and miss objects that are actually visible. Ground-truth boxes and real model outputs illustrate the gap in visual search under heavy clutter.</figcaption>
         </figure>
-
-        <div class="figure-grid examples-grid">
-          <figure class="research-figure">
-            <a class="figure-link" href="https://github.com/user-attachments/assets/81e049bd-47f8-4287-986f-43bb9adc23cb" target="_blank" rel="noopener noreferrer">
-              <img src="https://github.com/user-attachments/assets/81e049bd-47f8-4287-986f-43bb9adc23cb" alt="Workshop scenes with ground truth boxes, enlarged details of small objects, and present and absent object queries." width="1433" height="1650" loading="lazy">
-            </a>
-            <figcaption><strong>Figure 14 · Workshop examples.</strong> Green boxes mark ground truth, while numbered outlines and enlarged crops highlight small objects. Present and absent queries test recognition amid dense visual distractors.</figcaption>
-          </figure>
-          <figure class="research-figure">
-            <a class="figure-link" href="https://github.com/user-attachments/assets/378fa8c8-f29d-4507-95d9-956e947d18b2" target="_blank" rel="noopener noreferrer">
-              <img src="https://github.com/user-attachments/assets/378fa8c8-f29d-4507-95d9-956e947d18b2" alt="M-space saw example showing original scene, six crop windows, object features in natural context and on white backgrounds." width="1050" height="1488" loading="lazy">
-            </a>
-            <figcaption><strong>Figure 12(a) · M-space visualization of a saw.</strong> DINOv3 object-feature colors group by the saw's position within the crop. This pattern persists after the surrounding clutter is replaced with white, suggesting positional sensitivity rather than clutter alone.</figcaption>
-          </figure>
-        </div>
-
-        <div class="figure-group">
-          <figure class="research-figure">
-            <a class="figure-link" href="https://github.com/user-attachments/assets/9624e377-3655-4940-8a94-a3823100db7d" target="_blank" rel="noopener noreferrer">
-              <img src="https://github.com/user-attachments/assets/9624e377-3655-4940-8a94-a3823100db7d" alt="Comparison of mean crop-to-crop cosine distances with and without surrounding clutter across nine encoders, and percentage reductions after clutter removal." width="1600" height="778" loading="lazy">
-            </a>
-            <figcaption><strong>Figure 4 · Effect of surrounding clutter on crop-to-crop object-feature variation.</strong> Lower mean pairwise cosine distance means more consistent object features. Removing clutter reduces variation by 38.3–78.5% in seven encoders, compared with 21.9% for DINOv3.</figcaption>
-          </figure>
-          <figure class="research-figure">
-            <div class="figure-grid pca-grid">
-              <a class="figure-link" href="https://github.com/user-attachments/assets/1d24cfb8-8ff1-4d5a-a96d-dd63134db057" target="_blank" rel="noopener noreferrer">
-                <img src="https://github.com/user-attachments/assets/1d24cfb8-8ff1-4d5a-a96d-dd63134db057" alt="Qwen3-VL PCA plot: white-background object features cluster far more tightly than cluttered-context features." width="1100" height="968" loading="lazy">
-              </a>
-              <a class="figure-link" href="https://github.com/user-attachments/assets/4fbd2a0a-5db4-46bd-b020-e91a65267840" target="_blank" rel="noopener noreferrer">
-                <img src="https://github.com/user-attachments/assets/4fbd2a0a-5db4-46bd-b020-e91a65267840" alt="DINOv3 PCA plot: considerable feature variation remains on white backgrounds." width="1100" height="1114" loading="lazy">
-              </a>
-            </div>
-            <figcaption><strong>Figure 5 · PCA of crop-to-crop object-feature variation.</strong> Each point is one crop's object feature after removing its object’s mean feature direction. Qwen3-VL features become much more tightly grouped when clutter is removed, whereas DINOv3 retains considerable variation even on white backgrounds.</figcaption>
-          </figure>
-        </div>
         <p class="research-note"><strong>Earlier manuscript:</strong> Jiasheng Shi, Chia-Hsiang Kao, and Bharath Hariharan. “Lost in the Sauce of Clutter: A VLM Benchmark for Recognition in Cluttered Scenes.” Submitted to ECCV 2026 and a CVPR 2026 workshop.</p>
       </article>
 
